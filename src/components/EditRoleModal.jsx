@@ -127,6 +127,24 @@ const DASHBOARD_DATA = {
     "Debit Failures"
 
   ],
+  "Agami Analytics": [
+    "Data Insights",
+    "Chat Limit",
+    "Experiments",
+    "Experiments Stats",
+    "Request Tracking",
+    "Subscription Dashboard",
+    "State City Breakdown",
+    "Unpaid Users",
+  ],
+
+  "Marketing Smoky": [
+    "Overview",
+    "Campaigns",
+    "Ad Sets",
+    "Scaling Center",
+    "Daily Data Upload",
+  ],
 };
 
 
@@ -242,6 +260,23 @@ const BACKEND_KEYS = {
   "Juspay": "juspay",
   "Debit Failures": "debitFailures",
 
+  // Agami Analytics
+  "Data Insights": "dataInsights",
+  "Chat Limit": "chatLimit",
+  "Experiments": "experiments",
+  "Experiments Stats": "experimentsStats",
+  "Request Tracking": "requestTracking",
+  "Subscription Dashboard": "subscriptionDashboard",
+  "State City Breakdown": "stateCityBreakdown",
+  "Unpaid Users": "unpaidUsers",
+
+  // Marketing Smoky
+  "Overview": "overview",
+  "Campaigns": "campaigns",
+  "Ad Sets": "adSets",
+  "Scaling Center": "scalingCenter",
+  "Daily Data Upload": "dailyDataUpload",
+
 
 };
 
@@ -255,7 +290,9 @@ const DASHBOARD_KEY_MAP = {
   "Creator Onboarding and Payouts Dashboard": "creatorOnboardingPayoutsDashboard",
   "Calling Dashboard": "callingDashboard",
   "Analytics Dashboard": "analyticsDashboard",
-  "Agami Astro Dashboard": "agamiCustomerDashboard"
+  "Agami Astro Dashboard": "agamiCustomerDashboard",
+  "Agami Analytics": "agamiAnalytics",
+  "Marketing Smoky": "marketingSmoky",
 };
 
 
@@ -275,7 +312,9 @@ export default function EditRoleModal({ isOpen, onClose, roleId, refresh }) {
     creator: false,
     calling: false,
     analytics: false,
-    agami: false
+    agami: false,
+    agamiAnalytics: false,
+    marketing: false,
   });
 
 
@@ -476,6 +515,15 @@ export default function EditRoleModal({ isOpen, onClose, roleId, refresh }) {
             {renderAccordion("calling", "Calling Dashboard")}
             {renderAccordion("analytics", "Analytics Dashboard")} */}
             {renderAccordion("agami", "Agami Astro Dashboard")}
+            {renderAccordion(
+              "agamiAnalytics",
+              "Agami Analytics"
+            )}
+
+            {renderAccordion(
+              "marketing",
+              "Marketing Smoky"
+            )}
 
             {/* FOOTER */}
             <div className="flex justify-end gap-4 pt-6 mt-6" style={{ borderTop: `1px solid ${colors.cardBorder}` }}>
